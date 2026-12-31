@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Annotated interictal epileptiform discharges in intracranial EEG (iEEG) sleep data (Falach et al., 2024)",
-  "description": "Multichannel intracranial EEG (iEEG) recordings from 25 epilepsy patients during sleep, collected at Tel Aviv Sourasky Medical Center and UCLA. The dataset includes 852 interictal epileptiform discharges, primarily from the medial temporal lobe, annotated by expert neurologists. It supports development and evaluation of automated IED detection methods and is organized in BIDS format with electrode localization and sleep scoring information.",
-  "methods_description": "iEEG was recorded with depth electrodes using a Blackrock system referenced to a central scalp electrode and sampled at 2 kHz, then resampled to 1000 Hz for sharing. Each EDF file is a short sleep excerpt of 61 to 291 s. Expert neurologists annotated IEDs. Sleep stages were scored according to AASM criteria, and electrode coordinates are provided in MNI152Lin space for 18 participants.",
+  "description": "Multichannel intracranial EEG (iEEG) recordings from 25 epilepsy patients during sleep, collected at two medical centers (Tel Aviv Sourasky Medical Center and UCLA). The dataset includes 852 interictal epileptiform discharges, primarily from the medial temporal lobe, annotated by expert neurologists. It is organized in BIDS format with electrode coordinates for a subset of participants and supports development of machine learning detection of interictal discharges.",
+  "methods_description": "Depth-electrode iEEG was recorded during sleep in epilepsy patients at two hospitals using a Blackrock system, and short sleep excerpts (61 to 291 s) were shared as EDF files at 1000 Hz. Expert neurologists annotated interictal epileptiform discharges, and sleep stages were scored according to AASM criteria.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,11 +85,11 @@
     },
     {
       "funder_name": "National Institute of Neurological Disorders and Stroke",
-      "award_number": "U01 NS108930"
+      "award_number": "NS108930"
     },
     {
       "funder_name": "National Institute of Neurological Disorders and Stroke",
-      "award_number": "U01 NS123128"
+      "award_number": "NS123128"
     },
     {
       "funder_name": "National Institute of Neurological Disorders and Stroke",
@@ -97,14 +97,14 @@
     },
     {
       "funder_name": "European Research Council",
-      "award_number": "ERC-2019-CoG 864353"
+      "award_number": "864353"
     },
     {
       "funder_name": "European Research Council",
       "award_number": "101158226"
     },
     {
-      "funder_name": "Human Frontier Science Program",
+      "funder_name": "Human Frontier Science Program Organization",
       "award_number": "LT000440"
     }
   ],
@@ -122,8 +122,7 @@
     ".json",
     ".md",
     ".tsv",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "b50cadf8fee5f6a62126f696b71caedeeab8969af1ccd88eaf71a89e56879218"
+  "source_hash": "e2d8636b0d9785596df4b5ec6abbaf111d72856ef111b057160957b4a62b7e2b"
 }
